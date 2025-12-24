@@ -1,0 +1,26 @@
+{
+  "depthMap": {
+    "filename": "DepthMap_13.dat"
+  },
+  "light": {
+    "direction": [0, 0.5, 1],
+    "intensity": 1.0
+  },
+  "viewer": {
+    "position": [0, 100, 0]
+  },
+  "reflectionModel": {
+    "type": "phong",
+    "phongShininess": 32.0
+  },
+  "export": {
+    "format": "ply",
+    "filename": "output_phong.ply"
+  },
+  "image": {
+    "output": "output_phong.bmp",
+    "width": 800,
+    "height": 600
+  }
+}
+

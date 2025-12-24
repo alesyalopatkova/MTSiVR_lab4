@@ -1,0 +1,27 @@
+{
+  "depthMap": {
+    "filename": "DepthMap_13.dat"
+  },
+  "light": {
+    "direction": [0, 0.5, 1],
+    "intensity": 1.0
+  },
+  "viewer": {
+    "position": [0, 100, 0]
+  },
+  "reflectionModel": {
+    "type": "torrance-sparrow",
+    "roughness": 0.1,
+    "fresnel": 0.5
+  },
+  "export": {
+    "format": "stl",
+    "filename": "output_torrance.stl"
+  },
+  "image": {
+    "output": "output_torrance.bmp",
+    "width": 800,
+    "height": 600
+  }
+}
+
